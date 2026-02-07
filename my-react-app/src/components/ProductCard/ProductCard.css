@@ -1,0 +1,52 @@
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.card {
+  height: auto;
+  width: 280px;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  background: lightblue;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h2 {
+  margin: 10px 0;
+  color: #080808;
+}
+
+.card p {
+  font-size: 14px;
+  color: blue;
+}
+
+.card h3 {
+  color: black;
+  margin: 8px 0;
+}
+
+.card button {
+  padding: 8px 15px;
+  border: none;
+  background: #0b0c0c;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #0056b3;
+}

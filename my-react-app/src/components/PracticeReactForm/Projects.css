@@ -1,0 +1,47 @@
+/* MAIN CONTAINER */
+.projects-container {
+  min-height: 100vh;
+  padding: 30px;
+  background-color: #f8fafc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TITLE */
+.projects-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+/* LIST WRAPPER */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* EACH PROJECT */
+.project-item {
+  margin: 0;
+}
+
+/* LINK STYLE */
+.project-link {
+  display: block;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #0f172a;
+  font-size: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.project-link:hover {
+  background: #e0f2fe;
+  transform: translateX(5px);
+  color: #0369a1;
+}

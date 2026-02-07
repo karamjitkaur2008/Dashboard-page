@@ -1,0 +1,91 @@
+/* 🔹 Form container */
+form {
+  width: 450px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🔹 Labels */
+label {
+  font-weight: 600;
+  color: #4a3aff;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+/* 🔹 Input fields, Select, Textarea */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 2px solid #c7baff;
+  border-radius: 8px;
+  outline: none;
+  background: #f5f2ff;
+  transition: 0.3s;
+}
+
+/* 🔹 Focus effect */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #7b5bff;
+  background: #ebe5ff;
+  box-shadow: 0 0 5px rgba(123, 91, 255, 0.5);
+}
+
+/* 🔹 Checkbox & radio label alignment */
+input[type="checkbox"],
+input[type="radio"] {
+  margin-right: 6px;
+}
+
+/* 🔹 Fieldset design */
+fieldset {
+  border: 2px solid #c7baff;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+legend {
+  padding: 0 8px;
+  font-weight: 600;
+  color: #4a3aff;
+}
+
+/* 🔹 Error messages */
+p {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: red;
+}
+
+/* 🔹 Submit button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #6a5acd;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* 🔹 Button hover */
+button:hover {
+  background: #4b3ac4;
+}
